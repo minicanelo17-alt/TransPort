@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.env
+.env.*
+!.env.example
+.transpace-keyring.json
+.checks/
+*.tsbuildinfo
+next-env.d.ts
+*.log
+.DS_Store

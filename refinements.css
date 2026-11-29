@@ -1,0 +1,190 @@
+.card-reviews {
+  margin-left: auto;
+  color: #8c9586;
+  font-size: 10px;
+  white-space: nowrap;
+  font-weight: 500;
+}
+.rating {
+  background: #f8f3e2;
+  color: #575137;
+}
+.rating svg {
+  color: #c7a65d;
+}
+.photo-link img[src="/images/white-coach.jpg"] {
+  object-position: 50% 82%;
+}
+.fleet-actions {
+  margin-left: auto;
+  align-self: center;
+}
+.blocked-dates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 10px 0 20px;
+}
+.blocked-dates button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11px;
+  background: #f4ede5;
+  color: #8b725d;
+  border-radius: 6px;
+  padding: 6px 9px;
+}
+.review-form {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  margin-top: 17px;
+}
+.review-form h3 {
+  font-size: 16px;
+}
+.review-score {
+  display: flex;
+  gap: 5px;
+  margin: 8px 0 13px;
+}
+.review-score button {
+  color: #c7ae66;
+  padding: 3px;
+}
+.real-review-date {
+  font-size: 10px;
+  color: var(--muted);
+  margin-left: 9px;
+}
+.review-form > .btn {
+  margin-top: 12px;
+}
+.manual-invite {
+  margin-top: 14px;
+}
+.manual-invite input {
+  font-size: 10px;
+}
+.availability-description {
+  font-size: 12px;
+  line-height: 1.8;
+  color: var(--muted);
+  margin: 10px 0 15px;
+}
+@media (min-width: 761px) and (max-width: 940px) {
+  .card-reviews {
+    font-size: 9px;
+  }
+  .carrier-model {
+    gap: 4px;
+  }
+}
+@media (max-width: 760px) {
+  .hero-art .route-map text {
+    display: none;
+  }
+  .fleet-card {
+    flex-wrap: wrap;
+  }
+  .fleet-actions {
+    width: 100%;
+    margin: 0;
+  }
+  .fleet-actions .btn {
+    width: 100%;
+  }
+  .card-reviews {
+    font-size: 9px;
+  }
+}
+
+/* A complete offer, including its price, remains visible on laptop displays. */
+@media (min-width: 1001px) and (max-height: 820px) {
+  .site-header {
+    height: 63px;
+  }
+  .main-content {
+    padding-top: 18px;
+  }
+  .search-hero {
+    padding: 18px 24px 16px;
+  }
+  .hero-copy h1 {
+    font-size: 37px;
+    margin-top: 7px;
+  }
+  .hero-copy p {
+    font-size: 12.5px;
+    margin-top: 4px;
+  }
+  .trip-search {
+    margin-top: 17px;
+  }
+  .search-field {
+    height: 55px;
+  }
+  .swap-button {
+    top: 15px;
+  }
+  .route-map {
+    height: 111%;
+  }
+  .catalog-layout {
+    margin-top: 21px;
+  }
+  .results-heading {
+    margin-bottom: 13px;
+  }
+  .result-count-row h2 {
+    font-size: 23px;
+  }
+  .route-summary {
+    margin-top: 3px;
+  }
+  .carrier-photo {
+    aspect-ratio: 2.56;
+  }
+  .carrier-body {
+    padding: 12px 16px 13px;
+  }
+  .carrier-name {
+    font-size: 21px;
+  }
+  .vehicle-specs {
+    margin-top: 9px;
+  }
+  .carrier-bottom {
+    margin-top: 10px;
+    padding-top: 9px;
+  }
+  .carrier-bottom strong {
+    font-size: 21px;
+  }
+  .filter-heading {
+    padding-top: 15px;
+    padding-bottom: 14px;
+  }
+  .filter-group {
+    padding-top: 15px;
+    padding-bottom: 16px;
+  }
+  .filter-group-content {
+    margin-top: 11px;
+  }
+  .list-mode .carrier-photo {
+    aspect-ratio: auto;
+  }
+}
+
+@media (max-width: 374px) {
+  .header-actions .partner-link {
+    display: none;
+  }
+  .hero-copy h1 {
+    font-size: 27px;
+  }
+  .brand {
+    font-size: 24px;
+  }
+}

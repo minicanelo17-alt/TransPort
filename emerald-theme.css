@@ -1,0 +1,1328 @@
+/* ==========================================================================
+   TransPort (TP) · Emerald Neon Dark Design System
+   Palette:
+   --bg-main:     #0B1F16 (Основной фон)
+   --bg-surface:  #123528 (Фоновый элемент / карточки)
+   --bg-panel:    #1F4D37 (Карточки 2-го уровня, капсулы, панели)
+   --accent:      #A6FF6B (Акцентный CTA, неоновые линии)
+   --accent-soft: #DFFFB8 (Светлый акцент)
+   --light:       #F7FAF8 (Основной текст + белая поисковая капсула)
+   --text-sec:    #8FA598 (Вторичный текст)
+   --border:      #2E3B33 (Границы, разделители)
+   ========================================================================== */
+
+:root {
+  --bg-main: #0b1f16;
+  --bg-surface: #123528;
+  --bg-panel: #1f4d37;
+  --accent: #a6ff6b;
+  --accent-soft: #dfffb8;
+  --light: #f7faf8;
+  --text-sec: #8fa598;
+  --border-dark: #2e3b33;
+
+  --forest: #a6ff6b;
+  --deep: #0b1f16;
+  --ink: #f7faf8;
+  --muted: #8fa598;
+  --line: #2e3b33;
+  --soft-line: rgba(143, 165, 152, 0.16);
+  --page: #0b1f16;
+  --sage: #184231;
+  --lime: #a6ff6b;
+  color-scheme: dark;
+}
+
+body {
+  background: radial-gradient(
+      circle at 50% -10%,
+      rgba(31, 77, 55, 0.48) 0%,
+      rgba(11, 31, 22, 0) 58%
+    ),
+    #0b1f16 !important;
+  color: #f7faf8 !important;
+  font-family:
+    Inter,
+    Manrope,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif !important;
+}
+
+::selection {
+  background: #a6ff6b;
+  color: #0b1f16;
+}
+
+/* Top Preview Switcher Bar */
+.preview-role-dock {
+  background: rgba(8, 24, 17, 0.94) !important;
+  border-bottom: 1px solid rgba(166, 255, 107, 0.24) !important;
+}
+.preview-dock-label {
+  color: #8fa598 !important;
+}
+.preview-dock-buttons button {
+  background: rgba(18, 53, 40, 0.75) !important;
+  border: 1px solid #2e3b33 !important;
+  color: #f7faf8 !important;
+  border-radius: 20px !important;
+}
+.preview-dock-buttons button:hover:not(:disabled) {
+  border-color: rgba(166, 255, 107, 0.55) !important;
+  background: rgba(31, 77, 55, 0.85) !important;
+}
+.preview-dock-buttons button.active {
+  background: linear-gradient(135deg, #a6ff6b 0%, #dfffb8 100%) !important;
+  border-color: #a6ff6b !important;
+  color: #0b1f16 !important;
+  box-shadow: 0 0 18px rgba(166, 255, 107, 0.35) !important;
+}
+
+/* Site Header & Brand */
+.site-header {
+  background: rgba(11, 31, 22, 0.86) !important;
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid #2e3b33 !important;
+  height: 76px;
+}
+.tp-mark {
+  filter: drop-shadow(0 0 12px rgba(166, 255, 107, 0.22));
+}
+.tp-wordmark {
+  color: #f7faf8 !important;
+  font-weight: 700 !important;
+  letter-spacing: -1.1px !important;
+}
+.tp-wordmark > span {
+  color: #a6ff6b !important;
+}
+
+/* Header Navigation Capsules */
+.main-nav {
+  gap: 8px;
+}
+.main-nav button {
+  color: #c8d9cf !important;
+  border-radius: 24px !important;
+  padding: 9px 15px !important;
+  border: 1px solid transparent;
+  background: transparent;
+  font-weight: 500;
+}
+.main-nav button:hover {
+  background: rgba(18, 53, 40, 0.72) !important;
+  border-color: #2e3b33 !important;
+  color: #f7faf8 !important;
+}
+.main-nav button.active {
+  background: rgba(31, 77, 55, 0.78) !important;
+  border: 1px solid rgba(166, 255, 107, 0.42) !important;
+  color: #f7faf8 !important;
+  box-shadow:
+    inset 0 1px 0 rgba(223, 255, 184, 0.14),
+    0 0 16px rgba(166, 255, 107, 0.12);
+}
+.main-nav small,
+.bottom-nav small {
+  background: #a6ff6b !important;
+  color: #0b1f16 !important;
+  font-weight: 800;
+}
+
+.partner-link,
+.tp-security-link,
+.owner-top-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px !important;
+  border-radius: 24px !important;
+  background: rgba(18, 53, 40, 0.72) !important;
+  border: 1px solid #2e3b33 !important;
+  color: #e6f2ec !important;
+  font-size: 12.5px !important;
+  font-weight: 600 !important;
+  transition:
+    border-color 0.18s,
+    background 0.18s,
+    box-shadow 0.18s;
+}
+.partner-link:hover,
+.tp-security-link:hover,
+.owner-top-link:hover,
+.partner-link.active,
+.tp-security-link.active,
+.owner-top-link.active {
+  background: rgba(31, 77, 55, 0.92) !important;
+  border-color: rgba(166, 255, 107, 0.58) !important;
+  color: #f7faf8 !important;
+  box-shadow: 0 0 16px rgba(166, 255, 107, 0.16);
+}
+.partner-link svg:first-child,
+.tp-security-link svg:first-child,
+.owner-top-link svg:first-child {
+  color: #a6ff6b !important;
+}
+
+.header-divider {
+  background: #2e3b33 !important;
+}
+.profile-button {
+  background: rgba(18, 53, 40, 0.78) !important;
+  border: 1px solid #2e3b33 !important;
+  color: #f7faf8 !important;
+}
+.profile-button:hover {
+  border-color: rgba(166, 255, 107, 0.52) !important;
+  background: #1f4d37 !important;
+}
+
+/* ==========================================================================
+   Hero 3D Map Showcase + Floating White Search Capsule
+   ========================================================================== */
+.search-hero.emerald-map-hero {
+  position: relative;
+  padding: 0 !important;
+  border-radius: 22px !important;
+  background: #0d281d !important;
+  border: 1px solid rgba(166, 255, 107, 0.25) !important;
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.52),
+    inset 0 1px 0 rgba(223, 255, 184, 0.12);
+  overflow: visible !important;
+}
+
+.emerald-map-hero .hero-map-stage {
+  position: relative;
+  height: 282px !important;
+  border-radius: 21px 21px 0 0 !important;
+  border: 0 !important;
+  background: #0b1f16 !important;
+  overflow: hidden;
+}
+
+.emerald-hero-canvas {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.emerald-hero-bg-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+  opacity: 0.88;
+  filter: saturate(1.12) contrast(1.06);
+}
+.emerald-hero-vignette {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      circle at 50% 44%,
+      rgba(11, 31, 22, 0.06) 0%,
+      rgba(11, 31, 22, 0.62) 86%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(11, 31, 22, 0.42) 0%,
+      rgba(11, 31, 22, 0.08) 45%,
+      rgba(11, 31, 22, 0.88) 100%
+    );
+}
+.emerald-hero-canvas .route-map-panoramic {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+}
+
+/* Top-left glass badge on map: TP · TRANSPORT | АГРЕГАТОР ЗАКАЗНЫХ ПЕРЕВОЗОК */
+.hero-floating-tagline {
+  top: 18px !important;
+  left: 22px !important;
+  padding: 7px 15px !important;
+  border-radius: 24px !important;
+  background: rgba(11, 31, 22, 0.82) !important;
+  border: 1px solid rgba(166, 255, 107, 0.34) !important;
+  backdrop-filter: blur(10px);
+  font-size: 11px !important;
+  letter-spacing: 0.85px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.38);
+}
+.hero-floating-tagline b {
+  color: #a6ff6b !important;
+}
+.hero-floating-tagline span {
+  color: #f7faf8 !important;
+}
+
+/* Search Dock overlapping lower map edge */
+.emerald-search-dock {
+  position: relative;
+  z-index: 12;
+  margin-top: -34px;
+  padding: 0 22px 20px;
+  background: linear-gradient(
+    180deg,
+    rgba(11, 31, 22, 0) 0%,
+    rgba(13, 40, 29, 0.94) 28%,
+    #0e291e 100%
+  );
+  border-radius: 0 0 21px 21px;
+}
+
+/* Translucent glass halo around white search bar + glowing neon CTA */
+.emerald-search-dock .trip-search {
+  margin-top: 0 !important;
+  padding: 8px;
+  border-radius: 18px;
+  background: rgba(247, 250, 248, 0.14);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(223, 255, 184, 0.32);
+  box-shadow:
+    0 18px 44px rgba(3, 12, 8, 0.55),
+    0 0 28px rgba(166, 255, 107, 0.09);
+  gap: 10px;
+}
+
+/* Keep the inner 4-field search capsule crisp light #F7FAF8 as in the mockup */
+.emerald-search-dock .search-fields {
+  background: #f7faf8 !important;
+  color: #0b1f16 !important;
+  border-radius: 13px !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+.emerald-search-dock .search-field + .search-field::before {
+  background: #d8e2dc !important;
+}
+.emerald-search-dock .city-field label > span,
+.emerald-search-dock .field-trigger small {
+  color: #5f7469 !important;
+  font-weight: 500 !important;
+}
+.emerald-search-dock .city-field input,
+.emerald-search-dock .field-trigger b {
+  color: #0b1f16 !important;
+  font-weight: 700 !important;
+}
+.emerald-search-dock .city-field input::placeholder {
+  color: #8fa598 !important;
+}
+.emerald-search-dock .weekday {
+  color: #4f665a !important;
+}
+.emerald-search-dock .search-field-icon,
+.emerald-search-dock .field-trigger > svg:first-child {
+  color: #1f4d37 !important;
+}
+.emerald-search-dock .swap-button {
+  background: #ffffff !important;
+  border: 1px solid #cedbd3 !important;
+  color: #123528 !important;
+  box-shadow: 0 2px 8px rgba(11, 31, 22, 0.12);
+}
+.emerald-search-dock .swap-button:hover {
+  background: #e8f7dc !important;
+  border-color: #6bc449 !important;
+  color: #0b1f16 !important;
+}
+
+/* Glowing Neon Lime Search Button (#A6FF6B -> #DFFFB8) */
+.search-cta {
+  background: linear-gradient(135deg, #a6ff6b 0%, #c6ff97 100%) !important;
+  color: #0b1f16 !important;
+  border-radius: 13px !important;
+  font-weight: 750 !important;
+  min-width: 136px;
+  border: 1px solid #dfffb8 !important;
+  box-shadow:
+    0 6px 24px rgba(166, 255, 107, 0.42),
+    inset 0 1px 0 #ffffff;
+  transition:
+    transform 0.16s,
+    box-shadow 0.16s,
+    filter 0.16s !important;
+}
+.search-cta:hover:not(:disabled) {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 30px rgba(166, 255, 107, 0.58) !important;
+}
+
+/* Quick Chips below Search Bar */
+.quick-routes-bar {
+  margin-top: 14px !important;
+  gap: 8px !important;
+}
+.quick-routes-label {
+  color: #8fa598 !important;
+}
+.quick-routes-label svg {
+  color: #a6ff6b;
+}
+.quick-route-chip {
+  background: rgba(18, 53, 40, 0.85) !important;
+  border: 1px solid #2e3b33 !important;
+  color: #e4f0ea !important;
+  border-radius: 20px !important;
+  padding: 6px 13px !important;
+  font-size: 11.8px !important;
+  font-weight: 600 !important;
+}
+.quick-route-chip:hover {
+  background: #1f4d37 !important;
+  border-color: rgba(166, 255, 107, 0.55) !important;
+  color: #f7faf8 !important;
+}
+.quick-route-chip.active {
+  background: rgba(166, 255, 107, 0.18) !important;
+  border-color: #a6ff6b !important;
+  color: #dfffb8 !important;
+  box-shadow: 0 0 14px rgba(166, 255, 107, 0.2);
+}
+.children-hero-toggle {
+  border-color: rgba(166, 255, 107, 0.42) !important;
+  color: #dfffb8 !important;
+}
+.children-hero-toggle svg,
+.broadcast-hero-chip svg {
+  color: #a6ff6b !important;
+}
+.children-hero-toggle.active {
+  background: #a6ff6b !important;
+  border-color: #a6ff6b !important;
+  color: #0b1f16 !important;
+}
+.children-hero-toggle.active svg {
+  color: #0b1f16 !important;
+}
+.broadcast-hero-chip {
+  background: rgba(31, 77, 55, 0.9) !important;
+  border-color: rgba(166, 255, 107, 0.45) !important;
+  color: #dfffb8 !important;
+}
+
+/* ==========================================================================
+   5 Glowing Emerald Feature Orbs Strip (from Mockup)
+   ========================================================================== */
+.emerald-features-row {
+  margin-top: 18px;
+  padding: 18px 24px;
+  border-radius: 18px;
+  background: linear-gradient(
+    180deg,
+    rgba(18, 53, 40, 0.72) 0%,
+    rgba(11, 31, 22, 0.88) 100%
+  );
+  border: 1px solid #2e3b33;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+}
+.emerald-feature-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 9px;
+}
+.emerald-feature-orb {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(
+    circle at 50% 35%,
+    rgba(166, 255, 107, 0.22) 0%,
+    rgba(18, 53, 40, 0.92) 72%
+  );
+  border: 1.4px solid rgba(166, 255, 107, 0.55);
+  color: #dfffb8;
+  box-shadow:
+    0 0 22px rgba(166, 255, 107, 0.18),
+    inset 0 0 12px rgba(166, 255, 107, 0.14);
+}
+.emerald-feature-item strong {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #e5f0ea;
+  white-space: pre-line;
+}
+
+/* ==========================================================================
+   Popovers (Address Picker, Calendar, Passengers)
+   ========================================================================== */
+.popover {
+  background: #102d21 !important;
+  border: 1px solid rgba(166, 255, 107, 0.34) !important;
+  color: #f7faf8 !important;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65) !important;
+}
+.city-list > small,
+.calendar-grid small,
+.calendar-caption,
+.passengers-popover p,
+.address-hint-foot {
+  color: #8fa598 !important;
+  border-color: #2e3b33 !important;
+}
+.city-list button {
+  color: #f7faf8 !important;
+}
+.city-list button:hover {
+  background: #1f4d37 !important;
+}
+.city-list button > svg {
+  color: #a6ff6b !important;
+}
+.specify-street-btn {
+  background: rgba(31, 77, 55, 0.72) !important;
+  border: 1px dashed rgba(166, 255, 107, 0.5) !important;
+  color: #dfffb8 !important;
+}
+.calendar-grid button {
+  color: #f7faf8 !important;
+}
+.calendar-grid button:hover:not(:disabled) {
+  background: #1f4d37 !important;
+}
+.calendar-grid button.selected {
+  background: #a6ff6b !important;
+  color: #0b1f16 !important;
+  font-weight: 800;
+}
+.stepper input {
+  color: #f7faf8 !important;
+  background: transparent;
+}
+.children-trip-popover-toggle {
+  background: rgba(31, 77, 55, 0.65) !important;
+  border-color: rgba(166, 255, 107, 0.38) !important;
+}
+.children-trip-popover-toggle b {
+  color: #dfffb8 !important;
+}
+.children-trip-popover-toggle small {
+  color: #b7ccbf !important;
+}
+
+/* ==========================================================================
+   Buttons, Inputs, Badges & Global Panels in Dark Emerald
+   ========================================================================== */
+.btn-primary,
+.select-carrier {
+  background: linear-gradient(135deg, #a6ff6b 0%, #c4ff96 100%) !important;
+  color: #0b1f16 !important;
+  border: 1px solid #dfffb8 !important;
+  font-weight: 700 !important;
+  box-shadow: 0 4px 18px rgba(166, 255, 107, 0.25);
+}
+.btn-primary:hover:not(:disabled),
+.select-carrier:hover:not(:disabled) {
+  filter: brightness(1.06);
+  box-shadow: 0 6px 24px rgba(166, 255, 107, 0.42);
+}
+
+.btn-secondary,
+.icon-button,
+.load-more,
+.mobile-filter-toggle {
+  background: rgba(18, 53, 40, 0.85) !important;
+  border: 1px solid #2e3b33 !important;
+  color: #f7faf8 !important;
+}
+.btn-secondary:hover:not(:disabled),
+.icon-button:hover:not(:disabled),
+.load-more:hover {
+  background: #1f4d37 !important;
+  border-color: rgba(166, 255, 107, 0.5) !important;
+}
+
+.btn-lime {
+  background: linear-gradient(135deg, #a6ff6b 0%, #dfffb8 100%) !important;
+  color: #0b1f16 !important;
+  font-weight: 800 !important;
+}
+
+.text-link {
+  color: #a6ff6b !important;
+}
+.subtle-link,
+.muted-caption,
+.help-text {
+  color: #8fa598 !important;
+}
+.dark-eyebrow {
+  color: #a6ff6b !important;
+}
+.tiny-dot {
+  background: #a6ff6b !important;
+  box-shadow: 0 0 8px #a6ff6b;
+}
+
+/* Ad Showcase Window */
+.ad-showcase-window {
+  background: linear-gradient(105deg, #123528 0%, #0e2a1f 100%) !important;
+  border: 1px solid rgba(166, 255, 107, 0.28) !important;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.35) !important;
+}
+.ad-progress-line {
+  background: linear-gradient(90deg, #a6ff6b 0%, #dfffb8 100%) !important;
+}
+.ad-label-pill {
+  color: #a6ff6b !important;
+}
+.ad-timer-pill {
+  background: rgba(31, 77, 55, 0.9) !important;
+  border: 1px solid rgba(166, 255, 107, 0.35);
+  color: #dfffb8 !important;
+}
+.ad-showcase-body h3 {
+  color: #f7faf8 !important;
+}
+.ad-showcase-body p {
+  color: #b5c7bc !important;
+}
+.ad-dot-btn {
+  background: #0b1f16 !important;
+  color: #8fa598 !important;
+  border: 1px solid #2e3b33 !important;
+}
+.ad-dot-btn.active {
+  background: #a6ff6b !important;
+  color: #0b1f16 !important;
+  border-color: #a6ff6b !important;
+}
+
+/* Filters Sidebar & Carrier Cards */
+.filter-panel,
+.carrier-card,
+.content-panel,
+.empty-state,
+.order-card,
+.fleet-card,
+.broadcast-card,
+.benefit-card,
+.pricing-highlight-card,
+.kpi-card,
+.security-side,
+.security-panel,
+.security-login-card,
+.protection-card,
+.privacy-help {
+  background: #123528 !important;
+  border: 1px solid #2e3b33 !important;
+  color: #f7faf8 !important;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.26);
+}
+
+.carrier-card:hover {
+  border-color: rgba(166, 255, 107, 0.48) !important;
+  box-shadow:
+    0 14px 36px rgba(0, 0, 0, 0.42),
+    0 0 22px rgba(166, 255, 107, 0.08) !important;
+}
+.carrier-photo {
+  background: #0e281e !important;
+}
+.vehicle-tag {
+  background: rgba(11, 31, 22, 0.86) !important;
+  border: 1px solid rgba(166, 255, 107, 0.3);
+  color: #f7faf8 !important;
+}
+.children-photo-badge {
+  background: rgba(166, 255, 107, 0.92) !important;
+  color: #0b1f16 !important;
+  border-color: #dfffb8 !important;
+}
+.heart-button {
+  background: rgba(11, 31, 22, 0.82) !important;
+  border: 1px solid #2e3b33;
+  color: #d7e6dd !important;
+}
+.heart-button.is-saved {
+  background: rgba(166, 255, 107, 0.2) !important;
+  border-color: #a6ff6b !important;
+  color: #a6ff6b !important;
+}
+
+.carrier-name,
+.result-count-row h2,
+.page-intro h1,
+.filter-heading h2 {
+  color: #f7faf8 !important;
+}
+.verified-badge {
+  color: #a6ff6b !important;
+}
+.rating {
+  background: rgba(166, 255, 107, 0.14) !important;
+  border: 1px solid rgba(166, 255, 107, 0.3);
+  color: #dfffb8 !important;
+}
+.rating svg {
+  color: #a6ff6b !important;
+}
+.carrier-model,
+.card-reviews,
+.route-summary,
+.carrier-bottom small,
+.dialog-action-bar small {
+  color: #8fa598 !important;
+}
+.vehicle-specs > span {
+  background: rgba(11, 31, 22, 0.65) !important;
+  border: 1px solid #2e3b33 !important;
+  color: #cfe0d6 !important;
+}
+.vehicle-specs > span svg {
+  color: #a6ff6b;
+}
+.carrier-bottom {
+  border-top: 1px solid #2e3b33 !important;
+}
+.carrier-bottom strong,
+.dialog-action-bar strong,
+.order-card-right strong,
+.pricing-big-row strong {
+  color: #f7faf8 !important;
+}
+
+.result-count {
+  background: rgba(166, 255, 107, 0.18) !important;
+  border: 1px solid rgba(166, 255, 107, 0.36);
+  color: #a6ff6b !important;
+}
+.sort-select {
+  color: #d7e6dd !important;
+}
+.sort-select select,
+.view-switch {
+  background: #123528 !important;
+  border: 1px solid #2e3b33 !important;
+  color: #f7faf8 !important;
+}
+.view-switch button {
+  color: #8fa598 !important;
+}
+.view-switch button.active {
+  background: #1f4d37 !important;
+  color: #a6ff6b !important;
+}
+
+/* Filter Controls */
+.check-row {
+  color: #d3e2d9 !important;
+}
+.check-row input,
+.consent input {
+  background: #0b1f16 !important;
+  border-color: #3f574a !important;
+}
+.check-row input:checked,
+.consent input:checked {
+  background: #a6ff6b !important;
+  border-color: #a6ff6b !important;
+}
+.check-row input:checked::after,
+.consent input:checked::after {
+  border-color: #0b1f16 !important;
+}
+.price-inputs label {
+  background: #0b1f16 !important;
+  border-color: #2e3b33 !important;
+  color: #8fa598 !important;
+}
+.price-inputs input {
+  color: #f7faf8 !important;
+}
+.range-track {
+  background: #2e3b33 !important;
+}
+.range-active {
+  background: #a6ff6b !important;
+}
+.rating-filters button {
+  background: #0b1f16 !important;
+  border-color: #2e3b33 !important;
+  color: #8fa598 !important;
+}
+.rating-filters button.active {
+  background: #1f4d37 !important;
+  border-color: #a6ff6b !important;
+  color: #dfffb8 !important;
+}
+.verified-filter {
+  color: #d7e6dd !important;
+}
+.verified-filter svg {
+  color: #a6ff6b;
+}
+.verified-filter input {
+  background: #2e3b33 !important;
+}
+.verified-filter input:checked {
+  background: #a6ff6b !important;
+}
+.verified-filter input:checked::after {
+  background: #0b1f16 !important;
+}
+.safety-note,
+.broadcast-catalog-callout,
+.subscription-status-banner,
+.ad-upload-constructor-panel {
+  background: linear-gradient(135deg, #163f2f 0%, #102d21 100%) !important;
+  border: 1px solid rgba(166, 255, 107, 0.32) !important;
+  color: #e4f2ea !important;
+}
+.safety-note svg {
+  color: #a6ff6b;
+}
+.safety-note p,
+.broadcast-catalog-callout p,
+.subscription-status-banner p,
+.page-intro p,
+.benefit-card p,
+.content-panel > p {
+  color: #9cb3a6 !important;
+}
+.broadcast-catalog-callout strong,
+.subscription-status-banner strong {
+  color: #f7faf8 !important;
+}
+
+/* Modals, Forms, Deal Chat & Admin Tables */
+.modal-backdrop {
+  background: rgba(4, 14, 10, 0.76) !important;
+  backdrop-filter: blur(8px);
+}
+.modal {
+  background: #102d21 !important;
+  border: 1px solid rgba(166, 255, 107, 0.3) !important;
+  color: #f7faf8 !important;
+  box-shadow: 0 26px 80px rgba(0, 0, 0, 0.72) !important;
+}
+.modal-heading p,
+.detail-section > p,
+.review-item p,
+.consent,
+.details-list dt {
+  color: #9cb3a6 !important;
+}
+.close-button {
+  background: #123528 !important;
+  border-color: #2e3b33 !important;
+  color: #f7faf8 !important;
+}
+
+.field > span {
+  color: #cfe0d6 !important;
+}
+.field input,
+.field textarea,
+.field select {
+  background: #0b1f16 !important;
+  border: 1px solid #2e3b33 !important;
+  color: #f7faf8 !important;
+}
+.field input::placeholder,
+.field textarea::placeholder {
+  color: #6c8376 !important;
+}
+.field input:focus,
+.field textarea:focus,
+.field select:focus {
+  border-color: #a6ff6b !important;
+}
+
+.segment {
+  background: #0b1f16 !important;
+  border: 1px solid #2e3b33;
+}
+.segment button {
+  color: #8fa598 !important;
+}
+.segment button.active {
+  background: #1f4d37 !important;
+  color: #dfffb8 !important;
+}
+
+.tabs,
+.section-tabs {
+  border-bottom-color: #2e3b33 !important;
+}
+.tabs button,
+.section-tabs button {
+  color: #8fa598 !important;
+}
+.tabs button.active {
+  color: #a6ff6b !important;
+}
+.tabs button.active::after {
+  background: #a6ff6b !important;
+}
+.section-tabs button.active {
+  background: #1f4d37 !important;
+  border: 1px solid rgba(166, 255, 107, 0.38);
+  color: #dfffb8 !important;
+}
+.tabs small,
+.section-tabs small {
+  background: rgba(166, 255, 107, 0.16) !important;
+  color: #a6ff6b !important;
+}
+
+.carrier-dossier,
+.booking-route,
+.amenity-chips > span,
+.direct-connect-chip,
+.secure-form-note,
+.notice,
+.steps,
+.deal-chat-window,
+.carrier-offer-form,
+.ad-duration-config-box,
+.ad-cycle-visualizer,
+.requisites-preview,
+.online-pay-summary,
+.upload-zone,
+.online-feed-row,
+.broadcast-offer-item,
+.broadcast-waiting-box,
+.my-submitted-offer,
+.owner-demo-entry-box {
+  background: rgba(11, 31, 22, 0.72) !important;
+  border-color: #2e3b33 !important;
+  color: #e2efe8 !important;
+}
+.booking-route > strong,
+.carrier-dossier b {
+  color: #f7faf8 !important;
+}
+.booking-route > div > span,
+.direct-connect-chip svg,
+.carrier-dossier svg {
+  color: #a6ff6b !important;
+}
+
+/* Deal Chat Bubbles */
+.chat-security-banner {
+  background: rgba(31, 77, 55, 0.55) !important;
+  color: #cfe3d7 !important;
+}
+.chat-bubble {
+  background: #123528 !important;
+  border-color: #2e3b33 !important;
+  color: #f7faf8 !important;
+}
+.chat-bubble-row.is-mine .chat-bubble {
+  background: #1f4d37 !important;
+  border-color: rgba(166, 255, 107, 0.4) !important;
+}
+.chat-bubble-meta b {
+  color: #dfffb8 !important;
+}
+.chat-bubble-meta time {
+  color: #8fa598 !important;
+}
+.chat-bubble-text {
+  color: #f7faf8 !important;
+}
+.chat-attachment-btn,
+.doc-mini-link,
+.attach-chip-btn {
+  background: rgba(18, 53, 40, 0.9) !important;
+  border-color: rgba(166, 255, 107, 0.36) !important;
+  color: #dfffb8 !important;
+}
+.chat-payment-offer-card {
+  background: #0e281e !important;
+  border-color: rgba(166, 255, 107, 0.52) !important;
+}
+.chat-offer-requisites {
+  background: #123528 !important;
+  color: #d7e8de !important;
+}
+.quick-reply-chips button,
+.ad-quick-timers button,
+.ad-preset-pills button {
+  background: #123528 !important;
+  border-color: #2e3b33 !important;
+  color: #d3e3da !important;
+}
+.quick-reply-chips button:hover:not(:disabled) {
+  background: #1f4d37 !important;
+  border-color: rgba(166, 255, 107, 0.45) !important;
+}
+.ad-quick-timers button.active,
+.ad-preset-pills button.active {
+  background: #a6ff6b !important;
+  border-color: #a6ff6b !important;
+  color: #0b1f16 !important;
+}
+.chat-composer > input {
+  background: #0b1f16 !important;
+  border-color: #2e3b33 !important;
+  color: #f7faf8 !important;
+}
+
+/* Children OPGD & GAI Panels in Dark Emerald + Amber Accent */
+.carrier-opgd-reg-box,
+.carrier-opgd-detail-card,
+.opgd-inspector-box,
+.deal-opgd-card,
+.opgd-booking-toggle {
+  background: rgba(24, 58, 41, 0.78) !important;
+  border-color: rgba(166, 255, 107, 0.38) !important;
+  color: #f7faf8 !important;
+}
+.opgd-master-check,
+.carrier-opgd-detail-head,
+.deal-opgd-title strong,
+.opgd-rules-columns strong,
+.opgd-badge-pill {
+  color: #dfffb8 !important;
+}
+.opgd-reg-sub,
+.carrier-opgd-eq-tags span,
+.opgd-rules-columns li,
+.deal-opgd-title span {
+  color: #c8dcd0 !important;
+}
+.deal-opgd-pills > span,
+.opgd-bus-calc,
+.opgd-under7-toggle,
+.opgd-gai-support-check {
+  background: rgba(11, 31, 22, 0.78) !important;
+  border-color: #2e3b33 !important;
+  color: #dfffb8 !important;
+}
+.opgd-order-pill,
+.gai-turnkey-tag,
+.zero-fee-tag,
+.chat-count-pill {
+  background: rgba(166, 255, 107, 0.16) !important;
+  border: 1px solid rgba(166, 255, 107, 0.36) !important;
+  color: #dfffb8 !important;
+}
+.opgd-warning-item,
+.deal-opgd-inline-warn,
+.notice-error {
+  background: rgba(115, 38, 28, 0.55) !important;
+  border-color: rgba(255, 138, 112, 0.45) !important;
+  color: #ffd8cf !important;
+}
+
+/* Status Badges & Tables */
+.status {
+  background: rgba(143, 165, 152, 0.16) !important;
+  color: #cbd9d0 !important;
+}
+.status-pending {
+  background: rgba(255, 206, 107, 0.16) !important;
+  color: #ffe29e !important;
+}
+.status-approved,
+.status-paid,
+.status-demo_paid {
+  background: rgba(166, 255, 107, 0.18) !important;
+  color: #a6ff6b !important;
+}
+.status-cancelled,
+.status-declined {
+  background: rgba(255, 128, 112, 0.16) !important;
+  color: #ffb8ad !important;
+}
+
+.admin-stats > div {
+  background: #123528 !important;
+  border: 1px solid #2e3b33 !important;
+  color: #8fa598 !important;
+}
+.admin-stats strong,
+.kpi-card strong,
+.deal-amount-pill,
+.tariff-overview-card h3 {
+  color: #f7faf8 !important;
+}
+.admin-stats svg,
+.panel-icon,
+.empty-icon,
+.security-icon {
+  color: #a6ff6b !important;
+}
+.panel-icon,
+.empty-icon,
+.security-icon {
+  background: rgba(31, 77, 55, 0.75) !important;
+}
+th {
+  color: #8fa598 !important;
+  border-bottom-color: #2e3b33 !important;
+}
+td {
+  border-bottom-color: rgba(46, 59, 51, 0.7) !important;
+  color: #eaf3ee !important;
+}
+td small {
+  color: #8fa598 !important;
+}
+
+.ad-cycle-step {
+  background: #123528 !important;
+  border-color: #2e3b33 !important;
+}
+.ad-step-num {
+  background: #a6ff6b !important;
+  color: #0b1f16 !important;
+}
+.ad-cycle-step small {
+  color: #a6ff6b !important;
+}
+.ad-cycle-loop-tag {
+  background: #1f4d37 !important;
+  color: #dfffb8 !important;
+}
+.plan-period-card {
+  background: #0b1f16 !important;
+  border-color: #2e3b33 !important;
+  color: #f7faf8 !important;
+}
+.plan-period-card.selected {
+  background: #1f4d37 !important;
+  border-color: #a6ff6b !important;
+}
+.plan-period-price {
+  color: #a6ff6b !important;
+}
+.pricing-perks li {
+  color: #d7e6de !important;
+}
+.pricing-perks li svg {
+  color: #a6ff6b !important;
+}
+
+/* Footer & Mobile Navigation */
+.site-footer {
+  background: #091a12 !important;
+  border-top: 1px solid #2e3b33 !important;
+}
+.footer-inner p,
+.footer-base {
+  color: #8fa598 !important;
+  border-color: #2e3b33 !important;
+}
+.footer-links button {
+  color: #c9dad0 !important;
+}
+.bottom-nav {
+  background: rgba(11, 31, 22, 0.94) !important;
+  border-top: 1px solid #2e3b33 !important;
+}
+.bottom-nav button {
+  color: #8fa598 !important;
+}
+.bottom-nav button.active {
+  color: #a6ff6b !important;
+}
+.filter-column.mobile-open {
+  background: #0e281d !important;
+}
+
+/* Mobile Responsive Layout matching Mobile Card in Mockup */
+@media (max-width: 760px) {
+  .emerald-map-hero .hero-map-stage {
+    height: 196px !important;
+  }
+  .emerald-search-dock {
+    margin-top: -22px;
+    padding: 0 12px 14px;
+  }
+  .emerald-search-dock .search-fields {
+    grid-template-columns: 1fr !important;
+  }
+  .emerald-search-dock .search-field + .search-field {
+    border-top: 1px solid #dfe7e2 !important;
+  }
+  .emerald-search-dock .search-field + .search-field::before {
+    display: none !important;
+  }
+  .emerald-search-dock .swap-button {
+    top: auto !important;
+    bottom: -13px !important;
+    right: 16px !important;
+  }
+  .emerald-search-dock .trip-search {
+    flex-direction: column;
+  }
+  .emerald-search-dock .search-cta {
+    width: 100% !important;
+    min-height: 46px;
+  }
+  .preview-role-dock {
+    padding: 6px 10px !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto;
+    justify-content: flex-start !important;
+  }
+  .preview-dock-buttons {
+    flex-wrap: nowrap !important;
+  }
+  .preview-dock-buttons button {
+    white-space: nowrap;
+    font-size: 11px !important;
+    padding: 5px 10px !important;
+  }
+  .emerald-features-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 14px;
+  }
+}
+
+/* Ensure active preview dock pill always renders crisp dark text on neon lime */
+.preview-role-dock .preview-dock-buttons button.active,
+.preview-role-dock .preview-dock-buttons button.active span,
+.preview-role-dock .preview-dock-buttons button.active svg {
+  color: #0b1f16 !important;
+}
+
+/* Remove old refinement override that hid SVG text on mobile */
+@media (max-width: 760px) {
+  .emerald-hero-canvas .route-map-panoramic text {
+    display: block !important;
+  }
+  .emerald-hero-canvas .route-map-panoramic {
+    object-position: 78% center;
+  }
+}
+
+/* ==========================================================================
+   Fix Header Right Cutoff + Double-Canvas Metropolis Backdrop (Blurred Underlay + Crisp Card)
+   ========================================================================== */
+html,
+body,
+.site-shell {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.site-header {
+  width: 100% !important;
+  min-width: 100% !important;
+}
+.header-inner {
+  gap: clamp(10px, 1.6vw, 28px) !important;
+  min-width: 0;
+}
+.main-nav {
+  min-width: 0;
+  flex-shrink: 1;
+}
+.header-actions {
+  gap: 8px !important;
+  flex-shrink: 0;
+}
+
+/* Keep minimized preview button at bottom-right so it NEVER overlaps the top header */
+.preview-dock-minimized {
+  top: auto !important;
+  bottom: 20px !important;
+  right: 20px !important;
+  left: auto !important;
+  background: rgba(12, 38, 28, 0.94) !important;
+  border: 1px solid rgba(166, 255, 107, 0.45) !important;
+  color: #dfffb8 !important;
+}
+
+@media (max-width: 1320px) {
+  .main-nav button {
+    padding: 8px 11px !important;
+    font-size: 12px !important;
+  }
+  .partner-link,
+  .tp-security-link,
+  .owner-top-link {
+    padding: 7px 11px !important;
+    font-size: 11.5px !important;
+  }
+  .tp-security-link:not(.owner-top-link) > span {
+    display: none !important;
+  }
+  .tp-security-link:not(.owner-top-link) {
+    padding: 8px !important;
+    width: 34px !important;
+    height: 34px !important;
+  }
+}
+
+@media (max-width: 1100px) {
+  .owner-top-link > span {
+    display: none !important;
+  }
+  .owner-top-link {
+    padding: 8px !important;
+    width: 34px !important;
+    height: 34px !important;
+  }
+}
+
+/* Double-Layer Metropolis Canvas: Full-Bleed Blurred Underlay + Crisp Glass Foreground Card */
+.emerald-double-canvas-wrap {
+  position: relative;
+  z-index: 4;
+  padding: 16px 0 18px;
+}
+
+.emerald-blurred-underlay {
+  position: absolute;
+  top: -25px;
+  bottom: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100vw;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.emerald-blurred-underlay img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+  transform: scale(1.08);
+  filter: blur(11px) saturate(1.42) brightness(0.95);
+  opacity: 0.96;
+}
+
+.emerald-blurred-underlay::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(11, 31, 22, 0.46) 0%,
+    rgba(11, 31, 22, 0.04) 20%,
+    rgba(11, 31, 22, 0.08) 78%,
+    #0b1f16 100%
+  );
+}
+
+.emerald-double-canvas-wrap .search-hero.emerald-map-hero {
+  background: rgba(12, 38, 28, 0.68) !important;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(205, 245, 168, 0.34) !important;
+  box-shadow:
+    0 28px 70px rgba(0, 0, 0, 0.62),
+    0 0 0 1px rgba(166, 255, 107, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16) !important;
+}
